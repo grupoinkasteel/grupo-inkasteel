@@ -34,7 +34,9 @@
   "sameAs": [
     "https://www.instagram.com/grupo_inkasteel/",
     "https://www.facebook.com/profile.php?id=61596878672261",
-    "https://www.tiktok.com/@grupo.inkasteel"
+    "https://www.tiktok.com/@grupo.inkasteel",
+    "https://www.youtube.com/@grupoinkasteel",
+    "https://www.linkedin.com/company/grupo-inkasteel/"
   ]
 }
 </script>
@@ -115,13 +117,12 @@
   .card h3{font-size:1.1rem;margin-bottom:8px}
   .card p{color:var(--muted);font-size:.92rem}
 
-  /* Proyectos y clientes */
+  /* Proyectos */
   #proyectos{background:var(--bg-2)}
-  .grid-placeholder{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
-  .ph{border:2px dashed rgba(255,255,255,.16);border-radius:var(--radius);min-height:210px;display:grid;place-items:center;text-align:center;padding:24px;color:var(--muted)}
-  .ph strong{display:block;color:#fff;margin-bottom:4px}
-  .clients{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:18px}
-  .ph.small{min-height:110px}
+  .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:24px}
+  .project{background:var(--bg-3);border:1px solid rgba(255,255,255,.07);border-radius:var(--radius);overflow:hidden}
+  .project video{width:100%;aspect-ratio:16/9;object-fit:contain;background:#000;display:block}
+  .project h3{font-size:1.1rem;padding:16px 20px}
 
   /* Misión visión */
   .mv-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-bottom:22px}
@@ -163,6 +164,16 @@
   .wa{position:fixed;right:22px;bottom:22px;z-index:60;background:#25d366;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.45);transition:.2s}
   .wa:hover{transform:scale(1.08)}
   .wa svg{width:32px;height:32px;fill:#fff}
+
+  /* Bot Steelito */
+  .bot{position:fixed;right:18px;bottom:94px;z-index:60}
+  .bot-btn{width:70px;height:70px;border-radius:50%;border:3px solid var(--stone);background:var(--light);padding:3px;cursor:pointer;overflow:hidden;box-shadow:0 10px 26px rgba(0,0,0,.45)}
+  .bot-btn img{width:100%;height:100%;object-fit:contain}
+  .bot-panel{position:absolute;right:0;bottom:82px;width:min(290px,86vw);max-height:60vh;overflow:auto;background:var(--bg-3);border:1px solid var(--stone);border-radius:var(--radius);padding:18px;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+  .bot-panel[hidden]{display:none}
+  .bot-panel p{margin-bottom:12px;font-size:.92rem}
+  .bot-panel a{display:block;margin-top:8px;padding:9px 14px;border:1px solid var(--steel);border-radius:999px;font-size:.88rem;color:#fff}
+  .bot-panel a:hover{border-color:var(--stone);color:var(--stone)}
 
   /* Responsive */
   @media(max-width:900px){
@@ -261,27 +272,27 @@
   </div>
 </section>
 
-<!-- PROYECTOS Y CLIENTES (espacios para actualizar más adelante) -->
+<!-- PROYECTOS -->
 <section id="proyectos">
   <div class="container">
     <p class="eyebrow">Trayectoria</p>
     <h2 class="section-title">Proyectos realizados</h2>
-    <p class="section-sub">Pronto compartiremos aquí nuestras obras más representativas.</p>
-
-    <!-- AQUÍ SE AGREGARÁN LOS PROYECTOS: copiar un bloque <div class="ph"> y reemplazarlo por foto, nombre y ubicación -->
-    <div class="grid-placeholder">
-      <div class="ph"><div><strong>Proyecto 1</strong>Próximamente</div></div>
-      <div class="ph"><div><strong>Proyecto 2</strong>Próximamente</div></div>
-      <div class="ph"><div><strong>Proyecto 3</strong>Próximamente</div></div>
-    </div>
-
-    <h2 class="section-title" style="margin-top:70px;font-size:1.6rem">Clientes que confían en nosotros</h2>
-    <!-- AQUÍ SE AGREGARÁN LOS CLIENTES O LOGOS -->
-    <div class="clients">
-      <div class="ph small">Próximamente</div>
-      <div class="ph small">Próximamente</div>
-      <div class="ph small">Próximamente</div>
-      <div class="ph small">Próximamente</div>
+    <p class="section-sub">Conoce algunas de nuestras obras.</p>
+    <div class="projects">
+      <article class="project">
+        <video controls playsinline preload="metadata" aria-label="Video del Proyecto 1">
+          <source src="PROYECTO%201.mp4#t=0.5" type="video/mp4">
+          Tu navegador no puede reproducir este video.
+        </video>
+        <h3>Proyecto 1</h3>
+      </article>
+      <article class="project">
+        <video controls playsinline preload="metadata" aria-label="Video del Proyecto 2">
+          <source src="PROYECTO%202.mp4#t=0.5" type="video/mp4">
+          Tu navegador no puede reproducir este video.
+        </video>
+        <h3>Proyecto 2</h3>
+      </article>
     </div>
   </div>
 </section>
@@ -340,6 +351,14 @@
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 2h-3.2v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .8.1V9.1a6.1 6.1 0 1 0 5.3 6V8.6a7.6 7.6 0 0 0 4.4 1.4V6.8a4.4 4.4 0 0 1-4.4-4.8Z"/></svg>
               TikTok
             </a>
+            <a href="https://www.youtube.com/@grupoinkasteel" target="_blank" rel="noopener" aria-label="YouTube de Grupo InkaSteel">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.800a3 3 0 0 0 2.1 2.1c1.900.5 8.900.5 8.900.5s7 0 8.900-.5a3 3 0 0 0 2.1-2.100 31 31 0 0 0 .5-4.800 31 31 0 0 0-.5-4.800ZM9.700 15.100V8.900l5.900 3.100Z"/></svg>
+              YouTube
+            </a>
+            <a href="https://www.linkedin.com/company/grupo-inkasteel/" target="_blank" rel="noopener" aria-label="LinkedIn de Grupo InkaSteel">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 9h4v12H3zM5 3a2.3 2.3 0 1 1 0 4.6A2.3 2.3 0 0 1 5 3Zm5 6h3.8v1.7c.6-1 2-2 3.9-2 3.500 0 4.300 2.200 4.300 5.200V21h-4v-6.200c0-1.500-.3-2.700-1.900-2.700-1.700 0-2.100 1.200-2.100 2.800V21h-4Z"/></svg>
+              LinkedIn
+            </a>
           </div>
         </div>
       </div>
@@ -359,11 +378,26 @@
         <a href="https://www.instagram.com/grupo_inkasteel/" target="_blank" rel="noopener">Instagram</a>
         <a href="https://www.facebook.com/profile.php?id=61596878672261" target="_blank" rel="noopener">Facebook</a>
         <a href="https://www.tiktok.com/@grupo.inkasteel" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://www.youtube.com/@grupoinkasteel" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.linkedin.com/company/grupo-inkasteel/" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </div>
     <div>&copy; <span id="year"></span> Grupo InkaSteel. Todos los derechos reservados.</div>
   </div>
 </footer>
+
+<!-- Bot Steelito -->
+<div class="bot">
+  <div class="bot-panel" id="botPanel" hidden>
+    <p><strong>¡Hola! Soy Steelito.</strong><br>¿En qué te podemos ayudar?</p>
+    <a href="https://wa.me/51997208085?text=Hola%2C%20quisiera%20solicitar%20una%20cotizaci%C3%B3n." target="_blank" rel="noopener">Solicitar cotización</a>
+    <a href="https://wa.me/51997208085?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20sus%20servicios." target="_blank" rel="noopener">Consultar por servicios</a>
+    <a href="https://wa.me/51997208085?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20saneamiento%20y%20titulaci%C3%B3n." target="_blank" rel="noopener">Saneamiento y titulación</a>
+  </div>
+  <button type="button" class="bot-btn" id="botBtn" aria-label="Abrir Steelito" aria-expanded="false">
+    <img src="BOT%20STEELITO.png" alt="Steelito, el bot de Grupo InkaSteel">
+  </button>
+</div>
 
 <!-- Botón flotante de WhatsApp -->
 <a class="wa" href="https://wa.me/51997208085?text=Hola%20Grupo%20InkaSteel%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
@@ -377,6 +411,20 @@
   btn.addEventListener('click', function(){ menu.classList.toggle('open'); });
   menu.querySelectorAll('a').forEach(function(a){
     a.addEventListener('click', function(){ menu.classList.remove('open'); });
+  });
+  // Bot Steelito
+  var botBtn = document.getElementById('botBtn');
+  var botPanel = document.getElementById('botPanel');
+  botBtn.addEventListener('click', function(){
+    botPanel.hidden = !botPanel.hidden;
+    botBtn.setAttribute('aria-expanded', String(!botPanel.hidden));
+  });
+  // Solo un video a la vez
+  var videos = document.querySelectorAll('.project video');
+  videos.forEach(function(v){
+    v.addEventListener('play', function(){
+      videos.forEach(function(o){ if(o !== v) o.pause(); });
+    });
   });
   // Año automático
   document.getElementById('year').textContent = new Date().getFullYear();
